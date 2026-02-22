@@ -1,0 +1,50 @@
+{
+  "agent_name": "GTM Strategy Agent",
+  "agent_id": "699b739a270e64e9ee18204d",
+  "description": "Generates structured go-to-market strategy drafts for new product launches by retrieving historical precedents, methodologies, and regional data from the document knowledge base",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "market_context": "string",
+    "methodology": "string",
+    "sample_sizes": "string",
+    "channel_strategy": "string",
+    "timeline": "string",
+    "budget_allocation": "string",
+    "risk_assessment": "string",
+    "citations": [
+      {
+        "document_name": "string",
+        "section": "string",
+        "relevance": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "executive_summary": "Brief executive summary of the GTM plan",
+    "market_context": "Market analysis and context for the launch",
+    "methodology": "Recommended launch methodology and approach",
+    "sample_sizes": "Sample sizes and testing framework recommendations",
+    "channel_strategy": "Recommended distribution and marketing channels",
+    "timeline": "Proposed timeline and key milestones",
+    "budget_allocation": "Budget breakdown and allocation recommendations",
+    "risk_assessment": "Key risks and mitigation strategies",
+    "citations": [
+      {
+        "document_name": "sample string",
+        "section": "sample string",
+        "relevance": "sample string"
+      }
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

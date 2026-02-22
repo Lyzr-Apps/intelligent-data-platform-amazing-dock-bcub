@@ -1,0 +1,41 @@
+{
+  "agent_name": "Document Intelligence Agent",
+  "agent_id": "699b73990263953e570d7a69",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "answer": {
+        "type": "string",
+        "description": "The comprehensive answer to the user query"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "document_name": { "type": "string" },
+            "section": { "type": "string" },
+            "relevance": { "type": "string" }
+          },
+          "required": ["document_name", "section", "relevance"],
+          "additionalProperties": false
+        },
+        "description": "List of source citations"
+      },
+      "confidence": {
+        "type": "string",
+        "description": "Confidence level: high, medium, or low"
+      },
+      "follow_up_suggestions": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Suggested follow-up questions"
+      }
+    },
+    "required": ["answer", "citations", "confidence", "follow_up_suggestions"],
+    "additionalProperties": false
+  }
+}

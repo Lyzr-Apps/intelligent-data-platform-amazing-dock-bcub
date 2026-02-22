@@ -1,0 +1,44 @@
+{
+  "agent_name": "Document Intelligence Agent",
+  "agent_id": "699b73990263953e570d7a69",
+  "description": "Searches across CavinKare's uploaded document corpus (historic launch reports, market analyses, research files) to answer natural language queries with source citations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "citations": [
+      {
+        "document_name": "string",
+        "section": "string",
+        "relevance": "string"
+      }
+    ],
+    "confidence": "string",
+    "follow_up_suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "The comprehensive answer to the user query",
+    "citations": [
+      {
+        "document_name": "sample string",
+        "section": "sample string",
+        "relevance": "sample string"
+      }
+    ],
+    "confidence": "Confidence level: high, medium, or low",
+    "follow_up_suggestions": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

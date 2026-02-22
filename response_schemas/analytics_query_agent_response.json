@@ -1,0 +1,50 @@
+{
+  "agent_name": "Analytics Query Agent",
+  "agent_id": "699b739aca193ecd3fccb7a0",
+  "description": "Answers real-time market and performance questions using web search, providing current trends, competitor intelligence, and benchmark data",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis": "string",
+    "data_points": [
+      {
+        "metric": "string",
+        "value": "string",
+        "source": "string",
+        "date": "string"
+      }
+    ],
+    "sources": [
+      {
+        "title": "string",
+        "url": "string",
+        "snippet": "string"
+      }
+    ],
+    "trends": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "analysis": "The comprehensive analysis and answer",
+    "data_points": [
+      {
+        "metric": "sample string",
+        "value": "sample string",
+        "source": "sample string",
+        "date": "sample string"
+      }
+    ],
+    "sources": [
+      {
+        "title": "sample string",
+        "url": "sample string",
+        "snippet": "sample string"
+      }
+    ],
+    "trends": [
+      "sample string"
+    ]
+  }
+}

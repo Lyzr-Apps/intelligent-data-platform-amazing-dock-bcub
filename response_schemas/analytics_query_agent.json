@@ -1,0 +1,52 @@
+{
+  "agent_name": "Analytics Query Agent",
+  "agent_id": "699b739aca193ecd3fccb7a0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "analysis": {
+        "type": "string",
+        "description": "The comprehensive analysis and answer"
+      },
+      "data_points": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "metric": { "type": "string" },
+            "value": { "type": "string" },
+            "source": { "type": "string" },
+            "date": { "type": "string" }
+          },
+          "required": ["metric", "value", "source", "date"],
+          "additionalProperties": false
+        },
+        "description": "Key data points with sources"
+      },
+      "sources": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "title": { "type": "string" },
+            "url": { "type": "string" },
+            "snippet": { "type": "string" }
+          },
+          "required": ["title", "url", "snippet"],
+          "additionalProperties": false
+        },
+        "description": "Web sources referenced"
+      },
+      "trends": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Key market trends identified"
+      }
+    },
+    "required": ["analysis", "data_points", "sources", "trends"],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "agents": [
+    {
+      "name": "Document Intelligence Agent",
+      "agent_id": "699b73990263953e570d7a69",
+      "type": "independent",
+      "has_knowledge_base": true,
+      "rag_id": "699b736b3dc9e9e528285e3f",
+      "has_file_output": false,
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "GTM Strategy Agent",
+      "agent_id": "699b739a270e64e9ee18204d",
+      "type": "independent",
+      "has_knowledge_base": true,
+      "rag_id": "699b736b3dc9e9e528285e3f",
+      "has_file_output": true,
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    {
+      "name": "Analytics Query Agent",
+      "agent_id": "699b739aca193ecd3fccb7a0",
+      "type": "independent",
+      "has_knowledge_base": false,
+      "has_file_output": false,
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    }
+  ],
+  "knowledge_base": {
+    "name": "CavinKare Document Corpus",
+    "rag_id": "699b736b3dc9e9e528285e3f"
+  }
+}

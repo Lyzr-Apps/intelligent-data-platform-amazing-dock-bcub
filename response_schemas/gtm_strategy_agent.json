@@ -1,0 +1,60 @@
+{
+  "agent_name": "GTM Strategy Agent",
+  "agent_id": "699b739a270e64e9ee18204d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "executive_summary": {
+        "type": "string",
+        "description": "Brief executive summary of the GTM plan"
+      },
+      "market_context": {
+        "type": "string",
+        "description": "Market analysis and context for the launch"
+      },
+      "methodology": {
+        "type": "string",
+        "description": "Recommended launch methodology and approach"
+      },
+      "sample_sizes": {
+        "type": "string",
+        "description": "Sample sizes and testing framework recommendations"
+      },
+      "channel_strategy": {
+        "type": "string",
+        "description": "Recommended distribution and marketing channels"
+      },
+      "timeline": {
+        "type": "string",
+        "description": "Proposed timeline and key milestones"
+      },
+      "budget_allocation": {
+        "type": "string",
+        "description": "Budget breakdown and allocation recommendations"
+      },
+      "risk_assessment": {
+        "type": "string",
+        "description": "Key risks and mitigation strategies"
+      },
+      "citations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "document_name": { "type": "string" },
+            "section": { "type": "string" },
+            "relevance": { "type": "string" }
+          },
+          "required": ["document_name", "section", "relevance"],
+          "additionalProperties": false
+        },
+        "description": "Source citations from knowledge base"
+      }
+    },
+    "required": ["executive_summary", "market_context", "methodology", "sample_sizes", "channel_strategy", "timeline", "budget_allocation", "risk_assessment", "citations"],
+    "additionalProperties": false
+  }
+}
