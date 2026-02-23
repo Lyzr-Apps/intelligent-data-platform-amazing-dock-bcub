@@ -166,7 +166,7 @@ const SAMPLE_ANALYTICS_MESSAGES: ChatMessage[] = [
   {
     id: 'a1',
     role: 'user',
-    content: 'What is the current market share trend for CavinKare shampoo brands?',
+    content: 'What is the current market share trend for Trivision shampoo brands?',
     timestamp: '3:15 PM',
   },
   {
@@ -175,7 +175,7 @@ const SAMPLE_ANALYTICS_MESSAGES: ChatMessage[] = [
     content: '',
     timestamp: '3:16 PM',
     data: {
-      analysis: '## CavinKare Shampoo Market Share Analysis\n\nCavinKare\'s shampoo portfolio holds a **combined market share of 8.7%** in the Indian FMCG shampoo category.\n\n### Brand-wise Breakdown\n- **Chik Shampoo**: 5.2% market share (sachet segment leader in South India)\n- **Nyle Naturals**: 2.1% market share (growing at 14% QoQ)\n- **Meera Strong & Healthy**: 1.4% market share\n\nThe overall category is valued at **INR 12,400 Cr** with a CAGR of 9.2%. CavinKare\'s growth rate of **11.8%** outpaces the category average, primarily driven by Nyle\'s premiumization strategy and Chik\'s rural penetration.',
+      analysis: '## Trivision Shampoo Market Share Analysis\n\nTrivision\'s shampoo portfolio holds a **combined market share of 8.7%** in the Indian FMCG shampoo category.\n\n### Brand-wise Breakdown\n- **Chik Shampoo**: 5.2% market share (sachet segment leader in South India)\n- **Nyle Naturals**: 2.1% market share (growing at 14% QoQ)\n- **Meera Strong & Healthy**: 1.4% market share\n\nThe overall category is valued at **INR 12,400 Cr** with a CAGR of 9.2%. Trivision\'s growth rate of **11.8%** outpaces the category average, primarily driven by Nyle\'s premiumization strategy and Chik\'s rural penetration.',
       data_points: [
         { metric: 'Total Market Share', value: '8.7%', source: 'Nielsen Retail Audit', date: '2024-Q4' },
         { metric: 'Category Value', value: 'INR 12,400 Cr', source: 'Industry Report', date: '2024' },
@@ -198,7 +198,7 @@ const SAMPLE_ANALYTICS_MESSAGES: ChatMessage[] = [
 
 const SAMPLE_RECENT_QUERIES = [
   { query: 'Q4 personal care trends', time: '2 hours ago', snippet: 'Strong 12.3% YoY growth in personal care...' },
-  { query: 'Shampoo market share analysis', time: '4 hours ago', snippet: 'CavinKare holds 8.7% combined share...' },
+  { query: 'Shampoo market share analysis', time: '4 hours ago', snippet: 'Trivision holds 8.7% combined share...' },
   { query: 'Channel distribution performance', time: '1 day ago', snippet: 'E-commerce surged 34% while modern trade...' },
   { query: 'Budget allocation for new launch', time: '2 days ago', snippet: 'Recommended 40% ATL, 30% BTL, 30% digital...' },
 ]
@@ -415,7 +415,7 @@ function SidebarNav({
           <span className="text-primary-foreground font-bold text-sm font-serif">CK</span>
         </div>
         {!collapsed && (
-          <span className="font-bold text-base font-serif tracking-wide truncate">CavinKare AI</span>
+          <span className="font-bold text-base font-serif tracking-wide truncate">Trivision AI</span>
         )}
       </div>
 
@@ -900,7 +900,7 @@ function GTMPlannerScreen({ sampleData }: { sampleData: boolean }) {
         targetMarket: 'Tier-1 and Tier-2 cities, South India focus',
         launchTimeline: '2025-06-01',
         budgetRange: 'INR 15-20 Crore',
-        objectives: 'Achieve 3% market share in anti-dandruff segment within 12 months. Position as natural alternative to Head & Shoulders. Leverage CavinKare distribution network for quick penetration.',
+        objectives: 'Achieve 3% market share in anti-dandruff segment within 12 months. Position as natural alternative to Head & Shoulders. Leverage Trivision distribution network for quick penetration.',
       })
     } else {
       setFormData({
@@ -1809,7 +1809,7 @@ function AgentStatusPanel({ activeAgentId }: { activeAgentId: string | null }) {
 
 // ─── Screen Titles ───
 const SCREEN_TITLES: Record<Screen, string> = {
-  dashboard: 'CavinKare Intelligence',
+  dashboard: 'Trivision Intelligence',
   insights: 'Ask Insights',
   gtm: 'GTM Planner',
   analytics: 'Live Analytics',
